@@ -1,5 +1,7 @@
 # Harbourline for Jira
 
+![Harbourline project cover](Harbourline-project-cover.png)
+
 **Applied AI and workflow automation for residential real estate appraisal.**
 
 Harbourline is a workflow application designed around the work of Canadian residential property appraisers, from intake and dispatch to inspections, comparable-sales analysis, report review and delivery. It combines deterministic decision support with evidence-grounded AI assistance on Atlassian Forge and Jira.
@@ -25,6 +27,16 @@ Harbourline is a workflow application designed around the work of Canadian resid
 - **Backend:** Forge functions, resolvers, application storage and access checks.
 - **AI:** Forge LLM for optional evidence-grounded report review and bounded assistance. Model references are validated against supplied evidence; stale guidance is invalidated when inputs change.
 - **Rovo:** Read-only agent for explaining selected evidence, comparing sales and explaining dispatch proposals. Evidence snapshots are scoped to the account and installation, expire after 15 minutes, and can be withdrawn. The agent cannot independently release assignments, change values, sign or deliver a report.
+
+## Demonstration screenshots
+
+**Comparable-sale sensitivity analysis** — fictional case with leave-one-out changes and impact ranking.
+
+![Harbourline fictional comparable-sale sensitivity screen](Harbourline-Test-sales.jpg)
+
+**Evidence-grounded Rovo explanation** — a recorded example showing what the appraiser should recheck.
+
+![Harbourline Rovo explanation for a fictional comparable-sale exercise](Harbourline-Rovo-wording.jpg)
 
 ## What makes the AI useful
 
