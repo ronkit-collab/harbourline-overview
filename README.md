@@ -8,7 +8,7 @@ Harbourline is a workflow application designed around the work of Canadian resid
 
 [![Watch the Harbourline Codegeist demonstration](https://i.ytimg.com/vi/FF-R_l7gQ4A/hqdefault.jpg)](https://youtu.be/FF-R_l7gQ4A)
 
-**[Watch the demonstration](https://youtu.be/FF-R_l7gQ4A)** · **[Explore the 10-part tutorial series](https://www.youtube.com/playlist?list=PLWfFJI7YrdDk)** · **[Codegeist entry](https://devpost.com/software/harbourline)**
+**[Launch the interactive demo](https://ronkit-collab.github.io/harbourline-overview/)** (no login; fictional practice) · **[Watch the demonstration](https://youtu.be/FF-R_l7gQ4A)** · **[Explore the 10-part tutorial series](https://www.youtube.com/playlist?list=PLWfFJI7YrdDk)** · **[Codegeist entry](https://devpost.com/software/harbourline)**
 
 ## Workflow and capabilities
 
@@ -69,6 +69,6 @@ A heavily weighted comparable isn't necessarily the one with the largest effect 
 
 ## Scope
 
-This repository is a public portfolio case study, not the application's source repository. Proprietary code, credentials and appraisal-client records are intentionally excluded. Harbourline is not a substitute for professional appraisal judgment or a claim of independent production certification.
+This repository is a public portfolio case study, not the application's source repository. The separately published HTML is a browser-only compiled demonstration with fictional records, simulated local AI, and no live integrations. Private application source, backend code, credentials and appraisal-client records are excluded. Do not enter real client information in the demo. Harbourline is not a substitute for professional appraisal judgment or a claim of independent production certification.
 
 **Ronald Chan** · [GitHub portfolio](https://github.com/ronkit-collab)
